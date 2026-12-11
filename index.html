@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HANAMI 花見 | Japanese Sweets & Matcha</title>
+  <meta name="description" content="مقهى حلويات يابانية مستوحى من أزهار الساكورا يقدم الموتشي، التشيز كيك القطني، والماتشا في أجواء وردية هادئة.">
+  
+  <!-- Font Tajawal -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <aside class="announcement-bar" aria-label="شريط الإعلانات">
+    🎀 عرض اليوم المميز: ساكورا تشيز كيك + آيس ماتشا لاتيه بـ 38 ريال فقط! ✨
+  </aside>
+
+  <!-- HEADER & NAVIGATION -->
+  <header class="header-main">
+    <div class="container header-container">
+      <div class="logo-area">
+        <div class="logo-badge" aria-hidden="true">🌸</div>
+        <div class="logo-title">
+          <h1>HANAMI</h1>
+          <span>花見 · هانامي</span>
+        </div>
+      </div>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="قائمة التنقل">
+      <label for="menu-toggle" class="menu-btn" aria-hidden="true">☰</label>
+
+      <nav class="nav-menu" aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="#hero">الرئيسية</a></li>
+          <li><a href="#about">قصتنا</a></li>
+          <li><a href="#featured">المميز</a></li>
+          <li><a href="#menu">قائمة الحلويات</a></li>
+          <li><a href="#bento">صندوق البينتو</a></li>
+          <li><a href="#tea-ceremony">حفل الشاي</a></li>
+          <li><a href="#wishing-tree">شجرة الأمنيات</a></li>
+          <li><a href="#contact">حجز وتواصل</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- EDITORIAL HERO -->
+    <section id="hero" class="hero-section editorial-hero">
+      <div class="container editorial-hero-grid">
+        <div class="hero-editorial-copy">
+          <span class="editorial-kicker">花見 · HANAMI · SAKURA SEASON</span>
+          <h2>لحظتك الوردية الهادئة تبدأ من هنا</h2>
+          <p>استمتع بألذ الحلويات اليابانية الطازجة والماتشا الأصيلة في أجواء ساحرة ومريحة للدراسة والاسترخاء، مستوحاة من جمال موسم الساكورا الياباني.</p>
+          <div class="hero-buttons">
+            <a href="#menu" class="btn btn-primary">استعرض القائمة 🍡</a>
+            <a href="#contact" class="btn btn-secondary">احجز طاولتك 🌸</a>
+          </div>
+          <span class="editorial-side-note">A LITTLE MOMENT OF JAPAN</span>
+        </div>
+        <div class="hero-editorial-art" aria-label="HANAMI Japanese café editorial collage">
+          <div class="editorial-photo editorial-photo-main" role="img" aria-label="Cherry blossoms in a Japanese tea room"></div>
+          <div class="editorial-photo editorial-photo-detail" role="img" aria-label="Japanese cherry blossom branches"></div>
+          <div class="editorial-sun" aria-hidden="true"></div>
+          <span class="editorial-kanji" aria-hidden="true">あ</span>
+          <span class="editorial-wordmark" aria-hidden="true">HANAMI</span>
+          <span class="editorial-caption">静かなひととき<br><small>A quiet moment</small></span>
+        </div>
+      </div>
+      <div class="editorial-scroll" aria-hidden="true"><span></span> SCROLL TO EXPLORE</div>
+    </section>
+    <!-- JAPANESE GATEWAY -->
+    <section class="japan-gateway">
+      <div class="container">
+        <div class="section-header">
+          <span class="sub-title">بوابة اليابان</span>
+          <h2>لمسات ثقافة الساكورا</h2>
+        </div>
+        <div class="gateway-grid">
+          <article class="gateway-card">
+            <span class="jp-stamp">いらっしゃいませ</span>
+            <h3>رسالة ترحيب يابانية</h3>
+            <p>نرحب بكم بعبارة <strong>Irrashaimase</strong> اليابانية التقليدية التي تعبر عن حفاوة الاستقبال والدفء.</p>
+          </article>
+
+          <article class="gateway-card">
+            <span class="jp-stamp">桜の季節</span>
+            <h3>موسم الساكورا (Hanami)</h3>
+            <p>نحتفي بتقليد الـ Hanami السنوي حيث تتفتح أزهار الكرز لتضفي روح البهجة والسلام على كافة أركان مقهانا.</p>
+          </article>
+
+          <article class="gateway-card">
+            <span class="jp-stamp">今日の日本語</span>
+            <h3>كلمة يابانية اليوم</h3>
+            <div class="word-of-day">
+              <span class="word-jp">木漏れ日</span>
+              <span class="word-romaji">Komorebi</span>
+              <p style="font-size: 0.8rem; margin-top: 2px;">ضوء الشمس المتساقط بين أوراق الأشجار الهادئة.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about-section">
+      <div class="container about-grid">
+        <div class="about-text">
+          <span class="sub-title">قصة المقهى</span>
+          <h2>تأسس HANAMI ليجمع بين الجمال والذوق الياباني</h2>
+          <p>تأسس HANAMI ليجمع بين جمال أزهار الساكورا والحلويات اليابانية التقليدية. نسعى لتقديم تجربة هادئة ومريحة لعشاق الحلويات والماتشا في أجواء مستوحاة من الثقافة اليابانية الأصيلة.</p>
+          <p>نحن نهتم بأدق التفاصيل من المكونات المستوردة مباشرة من كيوتو إلى الديكورات الوردية الهادئة لتوفير مساحة مثالية للاسترخاء والعمل والدراسة.</p>
+          
+          <div class="about-highlights">
+            <div class="about-item">
+              <strong>سنة التأسيس:</strong>
+              <span>2026 م</span>
+            </div>
+            <div class="about-item">
+              <strong>سر الاسم:</strong>
+              <span>مستوحى من أزهار الكرز اليابانية الرقيقة.</span>
+            </div>
+          </div>
+        </div>
+        <figure class="about-image about-photo">
+          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=85" alt="Cherry blossoms in a quiet Japanese setting" loading="lazy">
+          <figcaption>أجواء هادئة وردية</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="sub-title">مميزاتنا الخاصة</span>
+          <h2>لماذا تختار HANAMI؟</h2>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">📸</div>
+            <h3>ركن تصوير الساكورا</h3>
+            <p>زاوية مصممة خصيصاً لالتقاط أجمل الصور التذكارية وسط أزهار الساكورا الوردية.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🎁</div>
+            <h3>هدايا يابانية صغيرة</h3>
+            <p>قسم مخصص لبيع التذكارات والهدايا اليابانية اللطيفة والأدوات الرسمية للماتشا.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">📚</div>
+            <h3>ركن الكتب والثقافة</h3>
+            <p>مكتبة تضم مجموعة مختارة من الكتب والمجلات حول الفن والثقافة اليابانية.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">💻</div>
+            <h3>بيئة دراسة هادئة</h3>
+            <p>مقابس كهرباء متوفرة في كافة الطاولات مع واي فاي سريع مجاني ومناسب للعمل.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🍵</div>
+            <h3>ماتشا يابانية فاخرة</h3>
+            <p>نستخدم أجود أنواع الماتشا المستوردة درجة احتفالية (Ceremonial Grade).</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🎓</div>
+            <h3>خصومات للطلاب</h3>
+            <p>خصم خاص 15% للطلاب عند تقديم البطاقة الجامعية أو المدرسية.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section id="featured" class="featured-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="sub-title">اختيارات مميزة</span>
+          <h2>المنتجات الأكثر طلباً هذا الشهر</h2>
+        </div>
+        <div class="featured-grid">
+          
+          <article class="featured-card">
+            <span class="featured-badge badge badge-pink">🌸 حلى الأسبوع</span>
+            <div class="featured-img-placeholder">🍰</div>
+            <div class="featured-body">
+              <h3>Sakura Cheesecake</h3>
+              <p>تشيز كيك ياباني خفيف وقطني مزين بأزهار الساكورا الطبيعية المحلاة مع طبق جيلي زهر الكرز.</p>
+              <div class="price-row">
+                <span class="price">28 ر.س</span>
+                <span class="badge badge-pink">موس طازج</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="featured-card">
+            <span class="featured-badge badge badge-pink">🍡 الأكثر طلباً</span>
+            <div class="featured-img-placeholder">🍓</div>
+            <div class="featured-body">
+              <h3>Strawberry Mochi</h3>
+              <p>موتشي ياباني طري وطازج محشو بالكريمة الخفيفة وحبة فراولة كاملة طازجة.</p>
+              <div class="price-row">
+                <span class="price">18 ر.س</span>
+                <span class="badge badge-pink">صنع يدوي</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="featured-card">
+            <span class="featured-badge badge badge-matcha">🍵 مشروب الشهر</span>
+            <div class="featured-img-placeholder">🧊</div>
+            <div class="featured-body">
+              <h3>Iced Matcha Latte</h3>
+              <p>مشروب ماتشا مثلج فاخر ومخفوق بالكريمة مع الحليب والمذاق الياباني الأصيل المنعش.</p>
+              <div class="price-row">
+                <span class="price">24 ر.س</span>
+                <span class="badge badge-matcha">Matcha Grade A</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section id="menu" class="menu-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="sub-title">قائمة الطعام كاملة</span>
+          <h2>حلويات ومشروبات HANAMI</h2>
+        </div>
+
+        <h3 class="menu-category-title pink-title">🍡 الحلويات اليابانية (Japanese Sweets)</h3>
+        <div class="menu-grid">
+          <article class="menu-item-card">
+            <div class="menu-img">🍡</div>
+            <div class="menu-info">
+              <h3>موتشي بالفراولة</h3>
+              <p>موتشي ياباني محشو بحبة فراولة طازجة وكريمة أزهار الساكورا.</p>
+            </div>
+            <div class="price-row"><span class="price">18 ر.س</span></div>
+          </article>
+
+          <article class="menu-item-card">
+            <div class="menu-img">🥞</div>
+            <div class="menu-info">
+              <h3>دوراياكي (Dorayaki)</h3>
+              <p>بان كيك ياباني مزدوج محشو بمعجون الفاصولياء الحمراء الحلوة (Anko).</p>
+            </div>
+            <div class="price-row"><span class="price">20 ر.س</span></div>
+          </article>
+
+          <article class="menu-item-card">
+            <div class="menu-img">🧀</div>
+            <div class="menu-info">
+              <h3>تشيز كيك ياباني قطني</h3>
+              <p>تشيز كيك ياباني خفيف وقوام هش يذوب في الفم.</p>
+            </div>
+            <div class="price-row"><span class="price">26 ر.س</span></div>
+          </article>
+
+          <article class="menu-item-card">
+            <div class="menu-img">🍡</div>
+            <div class="menu-info">
+              <h3>دانغو (Dango)</h3>
+              <p>كرات الأرز اليابانية المطهوة بالبخار والمغطاة بصلصة الشويا الحلوة.</p>
+            </div>
+            <div class="price-row"><span class="price">16 ر.س</span></div>
+          </article>
+
+          <article class="menu-item-card">
+            <div class="menu-img">🐟</div>
+            <div class="menu-info">
+              <h3>تاياكي (Taiyaki)</h3>
+              <p>كعكة يابانية على شكل سمكة محشوة بالكاسترد أو الماتشا.</p>
+            </div>
+            <div class="price-row"><span class="price">19 ر.س</span></div>
+          </article>
+
+          <article class="menu-item-card">
+            <div class="menu-img">🍰</div>
+            <div class="menu-info">
+              <h3>كعكة الماتشا</h3>
+              <p>كيكة إسفنجية خفيفة بطبقات كريمية ممزوجة بالماتشا الفاخرة.</p>
+            </div>
+            <div class="price-row"><span class="price">25 ر.س</span></div>
+          </article>
+
+          <article class="menu-item-card">
+            <div class="menu-img">🌸</div>
+            <div class="menu-info">
+              <h3>ساكورا تشيز كيك</h3>
+              <p>التشيز كيك الخاص بالمقهى مع نكهة زهر الكرز الياباني.</p>
+            </div>
+            <div class="price-row"><span class="price">28 ر.س</span></div>
+          </article>
+        </div>
+
+        <h3 class="menu-category-title matcha-title">🍵 الماتشا والشاي (Matcha & Tea)</h3>
+        <div class="menu-grid">
+          <article class="menu-item-card">
+            <div class="menu-img">🍵</div>
+            <div class="menu-info">
+              <h3>ماتشا لاتيه دافئ</h3>
+              <p>ماتشا يابانية دافئة مخفوقة بالحليب المبخر ورغوة حليب ناعمة.</p>
+            </div>
+            <div class="price-row"><span class="price">22 ر.س</span></div>
+          </article>
+
+          <article class="menu-item-card">
+            <div class="menu-img">🧊</div>
+            <div class="menu-info">
+              <h3>آيس ماتشا لاتيه</h3>
+              <p>ماتشا مثلجة منعشة تحضر طازجة يومياً.</p>
+            </div>
+            <div class="price-row"><span class="price">24 ر.س</span></div>
+          </article>
+
+          <article class="menu-item-card">
+            <div class="menu-img">🌸</div>
+            <div class="menu-info">
+              <h3>شاي الساكورا</h3>
+              <p>شاي ياباني معطر بأوراق وزهر الساكورا الطبيعية.</p>
+            </div>
+            <div class="price-row"><span class="price">20 ر.س</span></div>
+          </article>
+
+          <article class="menu-item-card">
+            <div class="menu-img">☕</div>
+            <div class="menu-info">
+              <h3>شاي ياسمين ياباني</h3>
+              <p>شاي أخضر معطر بأزهار الياسمين الهادئة.</p>
+            </div>
+            <div class="price-row"><span class="price">18 ر.س</span></div>
+          </article>
+
+          <article class="menu-item-card">
+            <div class="menu-img">🍑</div>
+            <div class="menu-info">
+              <h3>شاي خوخ مثلج</h3>
+              <p>مشروب شاي مثلج بنكهة الخوخ الياباني الطبيعي.</p>
+            </div>
+            <div class="price-row"><span class="price">20 ر.س</span></div>
+          </article>
+
+          <article class="menu-item-card">
+            <div class="menu-img">🍫</div>
+            <div class="menu-info">
+              <h3>هوت شوكليت وردي</h3>
+              <p>شوكولاتة بيضاء دافئة بنكهة ورائحة الساكورا الوردية.</p>
+            </div>
+            <div class="price-row"><span class="price">23 ر.س</span></div>
+          </article>
+        </div>
+
+        <h3 class="menu-category-title pink-title">🍓 الحلويات الخاصة (Signature Desserts)</h3>
+        <div class="menu-grid" style="margin-bottom: 0 !important;">
+          <article class="menu-item-card">
+            <div class="menu-img">🥞</div>
+            <div class="menu-info">
+              <h3>Sakura Pancake</h3>
+              <p>بان كيك ياباني منفوخ ومزين بقطع الفراولة وصوص الساكورا الوردي.</p>
+            </div>
+            <div class="price-row"><span class="price">32 ر.س</span></div>
+          </article>
+
+          <article class="menu-item-card">
+            <div class="menu-img">🍰</div>
+            <div class="menu-info">
+              <h3>Strawberry Mille Crepe</h3>
+              <p>طبقات الكريب الفرنسية اليابانية النحيفة جداً مع كريمة الفراولة.</p>
+            </div>
+            <div class="price-row"><span class="price">30 ر.س</span></div>
+          </article>
+
+          <article class="menu-item-card">
+            <div class="menu-img">🍨</div>
+            <div class="menu-info">
+              <h3>Sakura Parfait</h3>
+              <p>كأس البارفيه الياباني المكون من الموتشي، آيس كريم الماتشا، والساكورا.</p>
+            </div>
+            <div class="price-row"><span class="price">35 ر.س</span></div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BENTO BOX CUSTOMIZER -->
+    <section id="bento" class="bento-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="sub-title">تخصيص صندوق الحلويات</span>
+          <h2>🍱 بناء صندوق البينتو للحلويات (Sweets Bento Box)</h2>
+          <p>اختر مكونات صندوق البينتو الوردي الخاص بك والمكون من 3 أقسام لمشاركتها مع من تحب.</p>
+        </div>
+
+        <div class="bento-box-container">
+          <form onsubmit="return false;">
+            <div class="bento-grid-options">
+              
+              <div class="bento-group">
+                <h4>1. نوع الموتشي (Mochi)</h4>
+                <label class="bento-option">
+                  <input type="radio" name="mochi" checked>
+                  <span>موتشي فراولة 🍓</span>
+                </label>
+                <label class="bento-option">
+                  <input type="radio" name="mochi">
+                  <span>موتشي ماتشا 🍵</span>
+                </label>
+                <label class="bento-option">
+                  <input type="radio" name="mochi">
+                  <span>موتشي المانجو 🥭</span>
+                </label>
+              </div>
+
+              <div class="bento-group">
+                <h4>2. الحلوى الرئيسية (Main Sweets)</h4>
+                <label class="bento-option">
+                  <input type="radio" name="main_sweet" checked>
+                  <span>ساكورا تشيز كيك 🍰</span>
+                </label>
+                <label class="bento-option">
+                  <input type="radio" name="main_sweet">
+                  <span>دوراياكي بالفاصولياء 🥞</span>
+                </label>
+                <label class="bento-option">
+                  <input type="radio" name="main_sweet">
+                  <span>تاياكي بالكاسترد 🐟</span>
+                </label>
+              </div>
+
+              <div class="bento-group">
+                <h4>3. المشروب المرفق (Drink)</h4>
+                <label class="bento-option">
+                  <input type="radio" name="bento_drink" checked>
+                  <span>آيس ماتشا لاتيه 🧊</span>
+                </label>
+                <label class="bento-option">
+                  <input type="radio" name="bento_drink">
+                  <span>شاي ساكورا الدافئ 🌸</span>
+                </label>
+                <label class="bento-option">
+                  <input type="radio" name="bento_drink">
+                  <span>شاي خوخ مثلج 🍑</span>
+                </label>
+              </div>
+
+            </div>
+
+            <div style="text-align: center; margin-top: 20px;">
+              <button class="btn btn-primary" type="button">طلب صندوق البينتو الخاص (55 ريال)</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEA CEREMONY -->
+    <section id="tea-ceremony" class="tea-ceremony-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="sub-title">الطقوس اليابانية</span>
+          <h2>🍵 حفل الشاي والماتشا الياباني (Cha-no-yu)</h2>
+          <p>نحرص في HANAMI على تقديم الماتشا طبقاً للطقوس اليابانية التقليدية الهادئة.</p>
+        </div>
+
+        <div class="tea-grid">
+          <div class="tea-step">
+            <div class="tea-step-num">1</div>
+            <h3>اختيار مسحوق الماتشا</h3>
+            <p>نستخدم أوراق الشاي الخضراء المطحونة بعناية درجة Uji الفاخرة من كيوتو.</p>
+          </div>
+
+          <div class="tea-step">
+            <div class="tea-step-num">2</div>
+            <h3>التسخين والماء</h3>
+            <p>تسخين درجة حرارة الماء إلى 80 درجة مئوية بالضبط للحفاظ على الفوائد والنكهة.</p>
+          </div>
+
+          <div class="tea-step">
+            <div class="tea-step-num">3</div>
+            <h3>الخفق بفرشاة Chasen</h3>
+            <p>خفق الشاي بفرشاة الخيزران التقليدية بحركات سريعة للحصول على رغوة مخملية.</p>
+          </div>
+
+          <div class="tea-step">
+            <div class="tea-step-num">4</div>
+            <h3>التقديم بكل احترام</h3>
+            <p>تقديم الشاي في وعاء الـ Chawan الفخاري بكلا اليدين تعبيراً عن التقدير للزائر.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WISHING TREE -->
+    <section id="wishing-tree" class="wishing-tree-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="sub-title">شجرة الأمنيات (Ema - 絵馬)</span>
+          <h2>شاركونا أمنياتكم الوردية</h2>
+          <p>اترك أمنيتك مكتوبة على لوحات الإيما الخشبية لتعليقها في ركن الساكورا الخاص بالمقهى.</p>
+        </div>
+
+        <div class="ema-board">
+          <div class="ema-card">
+            <p class="ema-text">"أتمنى النجاح والتوفيق في هذا الفصل الدراسي والاستمتاع بالماتشا دائماً!"</p>
+            <span class="ema-author">- سارة م.</span>
+          </div>
+
+          <div class="ema-card">
+            <p class="ema-text">"أن أزور اليابان في موسم تفتح أزهار الساكورا العام القادم 🌸"</p>
+            <span class="ema-author">- نورة علي</span>
+          </div>
+
+          <div class="ema-card">
+            <p class="ema-text">"أفضل موتشي جربته في الرياض، مكان رايق جداً للدراسة."</p>
+            <span class="ema-author">- أحمد خالد</span>
+          </div>
+        </div>
+
+        <div style="max-width: 500px; margin: 20px auto 0; background: #FFF; padding: 18px; border-radius: var(--radius-md); box-shadow: var(--box-shadow);">
+          <form onsubmit="return false;">
+            <div class="form-group">
+              <label for="wish-input">اكتب أمنيتك وتعليقك:</label>
+              <input type="text" id="wish-input" class="form-control" placeholder="أمنيتك الوردية..." required>
+            </div>
+            <button class="btn btn-primary" style="width: 100%;">علّق أمنيتك على الشجرة 🌸</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="sub-title">معرض الصور</span>
+          <h2>أجواء المقهى والحلويات</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <div class="gallery-img-box">🌸</div>
+            <figcaption>ركن التصوير الوردي بأزهار الساكورا</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-img-box">💻</div>
+            <figcaption>منطقة الدراسة والعمل الهادئة</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-img-box">🍡</div>
+            <figcaption>الحلويات اليابانية الطازجة</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <div class="gallery-img-box">🍵</div>
+            <figcaption>تحضير الماتشا بالأسلوب التقليدي</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="reviews-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="sub-title">آراء زوارنا</span>
+          <h2>ماذا يقول أصدقاء HANAMI؟</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <blockquote>"الأجواء هادئة جداً ولطيفة، والماتشا لاتيه لديهم من أفضل ما ذقت في الرياض. المكان ممتاز للدراسة والتركيز."</blockquote>
+            <cite>- ريم الحمد</cite>
+          </article>
+
+          <article class="review-card">
+            <blockquote>"التشيز كيك الساكورا خفيف ولذيذ، وركن الكتب اليابانية أضاف تجربة فريدة جداً لم أجدها في مقهى آخر."</blockquote>
+            <cite>- فيصل الشمري</cite>
+          </article>
+
+          <article class="review-card">
+            <blockquote>"خدمة سريعة ولطيفة، والموتشي بالفراولة طازج جداً. أنصح بزيارته في فترة الظهيرة للهدوء."</blockquote>
+            <cite>- أروى عبد الله</cite>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="sub-title">الأسئلة الشائعة</span>
+          <h2>إجابات لأسئلتكم المتكررة</h2>
+        </div>
+
+        <div class="faq-container">
+          <details>
+            <summary>هل يتوفر حجز مسبق للطاولات؟</summary>
+            <p>نعم، يمكنك الحجز المسبق عبر النموذج المتاح في الموقع أو عبر التواصل المباشر مع المقهى لضمان توفر الطاولة.</p>
+          </details>
+
+          <details>
+            <summary>هل يتوفر واي فاي ومقابس كهربائية للدراسة؟</summary>
+            <p>بالتأكيد! نرحب بكافة الطلاب وصناع المحتوى، وتتوفر مقابس كهربائية بجوار جميع الطاولات مع واي فاي سريع مجاني.</p>
+          </details>
+
+          <details>
+            <summary>هل تتوفر خيارات نباتية (Vegan) ومشروبات بدون ألبان؟</summary>
+            <p>نعم، نوفر خيارات حليب الشوفان وحليب اللوز لجميع مشروبات الماتشا والشاي، بالإضافة لبعض الحلويات النباتية.</p>
+          </details>
+
+          <details>
+            <summary>هل المقهى مناسب للعائلات والأطفال؟</summary>
+            <p>نعم، المقهى يوفر جلسات مريحة وهادئة تناسب الأفراد والعائلات مع تجربة يابانية ممتعة للجميع.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- INFO SECTION -->
+    <section class="info-section">
+      <div class="container info-grid">
+        <div class="info-card">
+          <h3 style="color: var(--pink-dark); margin-bottom: 10px;">🕒 أوقات العمل</h3>
+          <p style="font-size: 0.9rem;">نرحب بكم خلال الأوقات التالية:</p>
+          <table class="info-table">
+            <thead>
+              <tr>
+                <th>الأيام</th>
+                <th>أوقات العمل</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>الأحد - الخميس</td>
+                <td>7:00 صباحاً إلى 11:00 مساءً</td>
+              </tr>
+              <tr>
+                <td>الجمعة - السبت</td>
+                <td>8:00 صباحاً إلى 12:00 منتصف الليل</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="info-card">
+          <h3 style="color: var(--pink-dark); margin-bottom: 10px;">📍 موقعنا وتواصلنا</h3>
+          <p style="font-size: 0.9rem;">تفضل بزيارتنا في فرعنا المميز:</p>
+          <address style="font-style: normal; margin-top: 10px; line-height: 1.7; font-size: 0.9rem;">
+            📍 شارع الساكورا، حي الربيع، الرياض، المملكة العربية السعودية<br>
+            📞 الهاتف: <a href="tel:0500000000" style="color: var(--pink-dark); font-weight: 700;"><bdi>0500000000</bdi></a><br>
+            ✉️ البريد: <a href="mailto:hello@sakurasweets.com" style="color: var(--pink-dark); font-weight: 700;"><bdi>hello@sakurasweets.com</bdi></a>
+          </address>
+          <div style="margin-top: 15px;">
+            <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-secondary" style="font-size: 0.85rem; padding: 6px 14px;">فتح الخريطة عبر Google Maps 🗺️</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMS -->
+    <section id="contact" class="forms-section">
+      <div class="container forms-grid">
+        
+        <!-- Reservation Form -->
+        <div class="form-box">
+          <h3>🌸 طلب حجز طاولة</h3>
+          <form action="#" method="POST">
+            <div class="form-group">
+              <label for="res-date">التاريخ:</label>
+              <input type="date" id="res-date" class="form-control" required>
+            </div>
+
+            <div class="form-group">
+              <label for="res-time">الوقت:</label>
+              <input type="time" id="res-time" class="form-control" required>
+            </div>
+
+            <div class="form-group">
+              <label for="res-guests">عدد الأشخاص:</label>
+              <select id="res-guests" class="form-control" required>
+                <option value="1">شخص واحد</option>
+                <option value="2" selected>شخصان</option>
+                <option value="3-4">3 إلى 4 أشخاص</option>
+                <option value="5+">مجموعة (5 فأكثر)</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">تأكيد طلب الحجز 🌸</button>
+            <p class="form-note">* ملاحظة: هذا نموذج حجز تجريبي للعرض الأكاديمي.</p>
+          </form>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="form-box">
+          <h3>💌 تواصل معنا</h3>
+          <form action="#" method="POST">
+            <div class="form-group">
+              <label for="full-name">الاسم الكامل:</label>
+              <input type="text" id="full-name" class="form-control" placeholder="مثال: سارة أحمد" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">البريد الإلكتروني:</label>
+              <input type="email" id="email" class="form-control" placeholder="name@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">رقم الجوال:</label>
+              <input type="tel" id="phone" class="form-control" placeholder="05xxxxxxxx" required>
+            </div>
+
+            <fieldset>
+              <legend>طريقة التواصل المفضلة</legend>
+              <div class="fieldset-options">
+                <label class="radio-label"><input type="radio" name="pref_contact" checked> <span>بريد إلكتروني</span></label>
+                <label class="radio-label"><input type="radio" name="pref_contact"> <span>واتساب</span></label>
+              </div>
+            </fieldset>
+
+            <div class="form-group">
+              <label for="message">الرسالة:</label>
+              <textarea id="message" class="form-control" placeholder="استفسارك أو اقتراحك..." required></textarea>
+            </div>
+
+            <div class="form-group" style="display: flex; align-items: center; gap: 8px;">
+              <input type="checkbox" id="privacy" required>
+              <label for="privacy" style="font-size: 0.8rem; font-weight: normal; margin-bottom: 0;">أوافق على سياسة الخصوصية واستخدام البيانات للتواصل.</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">إرسال الرسالة ✉️</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+
+    <!-- CREATOR CONTACT -->
+    <section id="connect" class="connect-section" aria-labelledby="connect-title">
+      <div class="container">
+        <div class="connect-panel">
+          <div class="connect-intro">
+            <span class="editorial-kicker" data-ar="صاحبة المشروع" data-en="THE CREATOR">صاحبة المشروع</span>
+            <h2 id="connect-title" data-ar="يسعدني تواصلكم." data-en="Let's Connect.">يسعدني تواصلكم.</h2>
+            <p data-ar="مساحة صغيرة للتواصل ومتابعة أعمالي واهتماماتي." data-en="A little space to connect and explore my work and interests.">مساحة صغيرة للتواصل ومتابعة أعمالي واهتماماتي.</p>
+          </div>
+          <div class="connect-links">
+            <a class="connect-link" href="tel:+966509274750" aria-label="Call +966 50 927 4750">
+              <span class="connect-symbol" aria-hidden="true">☎</span>
+              <span><small data-ar="رقم الجوال" data-en="PHONE">رقم الجوال</small><strong dir="ltr">+966 50 927 4750</strong></span>
+              <span class="connect-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="connect-link" href="mailto:shahad.farhan11@gmail.com">
+              <span class="connect-symbol" aria-hidden="true">✉</span>
+              <span><small data-ar="البريد الإلكتروني" data-en="EMAIL">البريد الإلكتروني</small><strong>shahad.farhan11@gmail.com</strong></span>
+              <span class="connect-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="connect-link" href="https://www.linkedin.com/in/shahad-al-anazi-a457832b7" target="_blank" rel="noopener noreferrer">
+              <span class="connect-symbol" aria-hidden="true">in</span>
+              <span><small>LINKEDIN</small><strong>shahad-al-anazi</strong></span>
+              <span class="connect-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="connect-link" href="https://github.com/shahadfarhan11-cmyk" target="_blank" rel="noopener noreferrer">
+              <span class="connect-symbol" aria-hidden="true">GH</span>
+              <span><small>GITHUB</small><strong>shahadfarhan11-cmyk</strong></span>
+              <span class="connect-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="connect-link" href="https://x.com/eii2u_1" target="_blank" rel="noopener noreferrer">
+              <span class="connect-symbol" aria-hidden="true">𝕏</span>
+              <span><small data-ar="حسابي على إكس" data-en="FOLLOW ON X">حسابي على إكس</small><strong>@eii2u_1</strong></span>
+              <span class="connect-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter-section">
+      <div class="container newsletter-box">
+        <h2>اشترك في نشرتنا الوردية 💌</h2>
+        <p style="font-size: 0.9rem;">احصل على أحدث الخصومات والعروض الرسمية للحلويات والماتشا الموسمية مباشرة عبر بريدك.</p>
+        <form class="newsletter-form" action="#" method="POST">
+          <input type="email" placeholder="أدخل بريدك الإلكتروني..." aria-label="البريد الإلكتروني للنشرة البريدية" required>
+          <button type="submit">اشتراك</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer-main">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <div class="footer-col">
+          <h4>HANAMI 花見</h4>
+          <p style="font-size: 0.88rem;">مقهى حلويات يابانية مستوحى من أزهار الساكورا اليابانية ورائحة الماتشا الأصيلة. مكانك الهادئ للعمل والدراسة والاسترخاء.</p>
+          <div class="social-links">
+            <a href="#" class="social-icon" aria-label="Instagram">📸</a>
+            <a href="#" class="social-icon" aria-label="TikTok">🎵</a>
+            <a href="#" class="social-icon" aria-label="X">🐦</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="#hero">الرئيسية</a></li>
+            <li><a href="#about">قصتنا</a></li>
+            <li><a href="#menu">قائمة الحلويات</a></li>
+            <li><a href="#bento">صندوق البينتو</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>معلومات التواصل</h4>
+          <ul>
+            <li>📍 الرياض، حي الربيع</li>
+            <li>📞 <bdi>0500000000</bdi></li>
+            <li>✉️ <bdi>hello@sakurasweets.com</bdi></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>سياسات وتراخيص</h4>
+          <ul>
+            <li><a href="#">سياسة الخصوصية</a></li>
+            <li><a href="#">شروط الخدمة</a></li>
+            <li><a href="#">مشروع أكاديمي 2026</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 HANAMI. جميع الحقوق محفوظة | مشروع ويب متكامل باستخدام Semantic HTML5 & Responsive CSS3.</p>
+      </div>
+    </div>
+  </footer>
+
+<script src="js/app.js" defer></script>
+
+</body>
+</html>
